@@ -1,0 +1,36 @@
+title: Default Page
+
+tabs:
+  content:
+    label: Content
+    fields:
+      headline:
+        type: text
+        label: Headline
+      text:
+        type: textarea
+        label: Text
+      notes:
+        type: textarea
+        label: Internal notes
+        role: admin
+  settings:
+    label: Settings
+    roles:
+      - admin
+      - editor
+    fields:
+      seoTitle:
+        type: text
+        label: SEO title
+      seoDescription:
+        type: textarea
+        label: SEO description
+  advanced:
+    label: Advanced
+    roles:
+      - "!viewer"
+    fields:
+      debugFlag:
+        type: toggle
+        label: Enable debug mode

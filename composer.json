@@ -1,0 +1,16 @@
+{
+    "name": "huskenmedien/kirby-role-blueprints",
+    "description": "Role-based filtering for Kirby blueprints. Allows showing or hiding blueprint fields, sections, tabs, and columns based on the current user's role.",
+    "license": "MIT",
+    "type": "kirby-plugin",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name":  "André Husken, Husken Medien GmbH",
+            "email": "kontakt@huskenmedien.de"
+        }
+    ],
+    "require": {
+        "getkirby/composer-installer": "^1.2"
+    }
+}
